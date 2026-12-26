@@ -17,7 +17,7 @@ import kotlinx.coroutines.launch
         AppointmentEntity::class,
         SalonSettingsEntity::class
     ],
-    version = 2,
+    version = 3,
     exportSchema = false
 )
 abstract class AppDatabase : RoomDatabase() {
@@ -40,6 +40,13 @@ abstract class AppDatabase : RoomDatabase() {
             }
         }
 
+        private val MIGRATION_2_3 = object : Migration(2, 3) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL("UPDATE salon_settings SET salonName = 'Mr. Dog Grooming' WHERE salonName = 'GuauSpa Peluquería Canina'")
+                db.execSQL("UPDATE salon_settings SET bookingBaseUrl = 'https://mrdoggrooming.app/reservar' WHERE bookingBaseUrl = 'https://guauspa.app/reservar'")
+            }
+        }
+
         fun getInstance(context: Context): AppDatabase {
             return INSTANCE ?: synchronized(this) {
                 val instance = Room.databaseBuilder(
@@ -47,7 +54,7 @@ abstract class AppDatabase : RoomDatabase() {
                     AppDatabase::class.java,
                     "guauspa.db"
                 )
-                    .addMigrations(MIGRATION_1_2)
+                    .addMigrations(MIGRATION_1_2, MIGRATION_2_3)
                     .addCallback(object : Callback() {
                         override fun onCreate(db: SupportSQLiteDatabase) {
                             super.onCreate(db)

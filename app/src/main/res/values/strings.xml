@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">GuauSpa</string>
+    <string name="app_name">Mr. Dog Grooming</string>
     <string name="nav_agenda">Agenda</string>
     <string name="nav_clients">Clientes</string>
     <string name="nav_booking">Reservas</string>
@@ -12,7 +12,7 @@
     <string name="action_settings">Configuración del salón</string>
     <string name="action_share_report">Compartir reporte</string>
     <string name="action_load_demo">Cargar datos de prueba</string>
-    <string name="cd_hero_spa">Banner de peluquería canina GuauSpa</string>
+    <string name="cd_hero_spa">Banner de peluquería canina Mr. Dog Grooming</string>
     <string name="cd_empty_schedule">Cachorro recién bañado esperando turno</string>
     <string name="cd_service_bath">Servicio de baño canino con espuma</string>
     <string name="local_mode_notice">Modo local activo: los datos se guardan en este dispositivo. Para sincronizar en tiempo real entre Android y PC se requiere activar la nube (Firebase).</string>

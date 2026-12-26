@@ -20,7 +20,7 @@ object WhatsAppHelper {
         petName: String = "",
         phone: String = ""
     ): String {
-        val base = settings.bookingBaseUrl.trim().trimEnd('/').ifEmpty { "https://guauspa.app/reservar" }
+        val base = settings.bookingBaseUrl.trim().trimEnd('/').ifEmpty { "https://mrdoggrooming.app/reservar" }
         val params = buildList {
             if (clientName.isNotBlank()) add("cliente=${encodeParam(clientName.trim())}")
             if (petName.isNotBlank()) add("mascota=${encodeParam(petName.trim())}")

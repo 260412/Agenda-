@@ -11,7 +11,7 @@ import com.example.R
 
 class ReminderReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
-        val title = intent.getStringExtra(NotificationHelper.EXTRA_TITLE) ?: "Recordatorio GuauSpa"
+        val title = intent.getStringExtra(NotificationHelper.EXTRA_TITLE) ?: "Recordatorio Mr. Dog Grooming"
         val message = intent.getStringExtra(NotificationHelper.EXTRA_MESSAGE) ?: "Tienes un turno de baño próximo."
         val notificationId = intent.getIntExtra(NotificationHelper.EXTRA_NOTIFICATION_ID, 1001)
 

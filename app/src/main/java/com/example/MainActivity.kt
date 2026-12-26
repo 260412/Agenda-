@@ -164,7 +164,7 @@ fun GuauSpaApp(viewModel: GuauSpaViewModel) {
                         ) {
                             Icon(
                                 imageVector = Icons.Rounded.Pets,
-                                contentDescription = "GuauSpa",
+                                contentDescription = "Mr. Dog Grooming",
                                 tint = MaterialTheme.colorScheme.primary
                             )
                         }
@@ -491,7 +491,7 @@ fun GuauSpaApp(viewModel: GuauSpaViewModel) {
 }
 
 private fun headerTitle(tab: AppTab): String = when (tab) {
-    AppTab.AGENDA -> "GuauSpa"
+    AppTab.AGENDA -> "Mr. Dog Grooming"
     AppTab.CLIENTS -> "Clientes"
     AppTab.BOOKING -> "Reservas y WhatsApp"
     AppTab.REPORTS -> "Reportes diarios"

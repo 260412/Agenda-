@@ -144,7 +144,7 @@ fun BookingPortalScreen(
                                 onSendWhatsAppFeedback("Abriendo WhatsApp con enlace de reserva…")
                             },
                             onCopy = { link ->
-                                WhatsAppHelper.copyToClipboard(context, "Enlace de reserva GuauSpa", link)
+                                WhatsAppHelper.copyToClipboard(context, "Enlace de reserva Mr. Dog Grooming", link)
                                 onSendWhatsAppFeedback("Enlace copiado al portapapeles")
                             },
                             onShare = { msg ->

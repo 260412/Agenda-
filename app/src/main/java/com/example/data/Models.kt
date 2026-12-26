@@ -119,10 +119,10 @@ data class AppointmentEntity(
 @Entity(tableName = "salon_settings")
 data class SalonSettingsEntity(
     @PrimaryKey val id: Int = 1,
-    val salonName: String = "GuauSpa Peluquería Canina",
+    val salonName: String = "Mr. Dog Grooming",
     val whatsappNumber: String = "",
     val address: String = "",
-    val bookingBaseUrl: String = "https://guauspa.app/reservar",
+    val bookingBaseUrl: String = "https://mrdoggrooming.app/reservar",
     val paymentLinkUrl: String = "",
     val currencySymbol: String = "$",
     val openHour: Int = 9,

@@ -112,10 +112,10 @@ fun AdminSettingsDialog(
         val safeOpen = openHour.coerceIn(6, 18)
         val safeClose = closeHour.coerceIn((safeOpen + 1).coerceAtMost(22), 23)
         initial.copy(
-            salonName = salonName.trim().ifEmpty { "GuauSpa Peluquería Canina" },
+            salonName = salonName.trim().ifEmpty { "Mr. Dog Grooming" },
             whatsappNumber = whatsapp.trim(),
             address = address.trim(),
-            bookingBaseUrl = bookingUrl.trim().ifEmpty { "https://guauspa.app/reservar" },
+            bookingBaseUrl = bookingUrl.trim().ifEmpty { "https://mrdoggrooming.app/reservar" },
             paymentLinkUrl = paymentUrl.trim(),
             currencySymbol = currency.trim().ifEmpty { "$" },
             openHour = safeOpen,
