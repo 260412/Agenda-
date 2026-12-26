@@ -1,0 +1,6 @@
+{
+  "name": "GuauSpa",
+  "description": "Agenda de turnos para baños y peluquería canina, gestión de clientes, recordatorios y reservas por WhatsApp, cobros y reportes diarios con sincronización en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
